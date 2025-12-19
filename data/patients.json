@@ -1,0 +1,29 @@
+[
+    {
+        "id": 101,
+        "name": "Arun Kumar",
+        "age": 28,
+        "gender": "Male",
+        "phone": "9876543210",
+        "email": "arun.kumar@gmail.com",
+        "address": "Coimbatore"
+    },
+    {
+        "id": 102,
+        "name": "Divya Ramesh",
+        "age": 32,
+        "gender": "Female",
+        "phone": "9123456789",
+        "email": "divya.ramesh@gmail.com",
+        "address": "Chennai"
+    },
+    {
+        "id": 103,
+        "name": "Sathish Raj",
+        "age": 40,
+        "gender": "Male",
+        "phone": "9001122334",
+        "email": "sathish.raj@gmail.com",
+        "address": "Madurai"
+    }
+]

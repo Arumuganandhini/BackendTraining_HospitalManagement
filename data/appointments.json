@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "patientId": 101,
+        "doctorId": 1,
+        "date": "2025-12-20",
+        "time": "10:30 AM",
+        "reason": "General Checkup"
+    },
+    {
+        "id": 2,
+        "patientId": 102,
+        "doctorId": 2,
+        "date": "2025-12-21",
+        "time": "02:00 PM",
+        "reason": "Back Pain"
+    },
+    {
+        "id": 3,
+        "patientId": 103,
+        "doctorId": 3,
+        "date": "2025-12-22",
+        "time": "11:15 AM",
+        "reason": "Skin Allergy"
+    }
+]
